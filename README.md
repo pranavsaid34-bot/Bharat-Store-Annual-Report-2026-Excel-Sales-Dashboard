@@ -18,7 +18,7 @@ Report 2026, fully interactive with PivotTables, charts and slicers.
 
 📥 Download the file, open it in Excel, click the slicers and explore the data yourself!
 ## 🚀 How to Use
-1. Download <a href="https://github.com/pranavsaid34-bot/Excel-Project-Hub1/blob/main/Excel%20First%20Dashboard%20sales.xlsx">`Excel_First_Dashboard_sales.xlsx`.</a>
+1. Download <a href="Bharat Store Data Analysis.xlsx">`Bharat Store Data Analysis.xlsx`.</a>
 
 🗳️ Quick question: which Excel feature do you use most?
 1️⃣ PivotTables
